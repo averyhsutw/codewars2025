@@ -1,4 +1,4 @@
-# Problem 12: Frequency Recalibration System
+# Frequency Recalibration System
 
 Source: supplied screenshots of the 2025 CodeWars problem booklet.
 

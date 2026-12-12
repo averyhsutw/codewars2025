@@ -1,4 +1,4 @@
-# Problem 11: The Mole Family's Maze Path
+# The Mole Family's Maze Path
 
 Source: the supplied screenshots of the 2025 CodeWars problem booklet. This Markdown version preserves the problem's rules, constraints, and examples.
 
